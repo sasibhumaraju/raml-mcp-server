@@ -1,0 +1,32 @@
+{
+  "name": "raml-generator-cursor",
+  "version": "1.0.0",
+  "description": "RAML generator from database schema using AI",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "cd client && npm run dev",
+    "install:all": "npm install && cd client && npm install"
+  },
+  "keywords": [
+    "raml",
+    "api",
+    "generator",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.22.0",
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.21.2",
+    "node-fetch": "^3.3.2",
+    "openai": "^4.20.1",
+    "raml-1-parser": "^1.1.67",
+    "webapi-parser": "^0.5.0"
+  }
+}

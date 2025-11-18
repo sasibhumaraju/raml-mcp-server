@@ -1,0 +1,10 @@
+{
+	"servers": {
+		"my-mcp-server-e208a825": {
+			"type": "stdio",
+			"command": "lifx",
+			"args": []
+		}
+	},
+	"inputs": []
+}
